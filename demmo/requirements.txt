@@ -1,0 +1,9 @@
+streamlit>=1.28.0
+transformers>=4.35.0
+torch>=2.1.0
+spacy>=3.7.0
+langdetect>=1.0.9
+sentencepiece>=0.1.99
+python-dotenv>=1.0.0
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
